@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!--- -- tailwind - ----->
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+                poppins: ["Red Hat Display", "sans-serif"],
+            }
+          }
+        }
+      }
+    </script> -->
+
+    <!--- -- font family - ----->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="bg-[url('images/pattern-background-desktop.svg')] bg-no-repeat bg-size-cover h-screen flex items-center font-(sans-serif:Red-Hat-Display) bg-[hsl(225,100%,94%)] bg-contain">
+    <section class="bg-white w-85 mx-auto rounded-2xl">
+        <img src="images/illustration-hero.svg" alt="" width="100%" class="rounded-t-2xl">
+        <div>
+            <h1 class="font-bold text-2xl pt-10 pb-3 text-center text-[hsl(223,47%,23%)]">Order Summary</h1>
+            <p class="text-center px-6 text-[hsl(224,23%,55%)]">You can now listen to millions of songs, audiobooks, and podcasts on any device anywhere you like!</p>
+            <div class="flex justify-between items-center bg-[hsl(225,100%,98%)] rounded-lg p-4 m-6">
+                <img src="images/icon-music.svg" alt="icon-music">
+                <div class="pr-11">
+                    <h2 class="font-bold text-[hsl(223,47%,23%)]">Annual Plan</h2>
+                    <p class="text-[hsl(224,23%,55%)]">$59.99/year</p>
+                </div>
+                <a href="#" class="text-[hsl(245,75%,52%)] underline font-bold">Change</a>
+            </div>
+            <h4 class="bg-[hsl(245,75%,52%)] text-center m-6 px-2 py-2 rounded-lg text-[hsl(225,100%,98%)] shadow-2xl shadow-blue-900/50 cursor-default font-semibold text-1xl">Proceed to Payment</h4>
+            <h4 class="text-center text-[hsl(224,23%,55%)] mb-8 cursor-pointer font-semibold">Cancel Order</h4>
+        </div>   
+    </section>
+</body>
+</html>
